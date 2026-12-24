@@ -1,7 +1,7 @@
 // src/lib/site.ts
 // サイト全体で共有する定数。URL やナビ文言はここだけを直す。
 
-export const SITE_URL = "https://www.nrt-loft.jp";
+export const SITE_URL = "https://loft.nebulab.jp";
 
 export const SITE_NAME = "NRT LOFT";
 export const SITE_TAGLINE = "OPEN FLOOR, OPEN MIND";
